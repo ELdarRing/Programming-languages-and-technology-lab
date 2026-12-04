@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог фотографий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Photo Gallery</h1>
+        <p>Каталог фотографий по альбомам</p>
+    </header>
+
+    <main class="container">
+
+        <section class="albums-section">
+            <h2>Альбомы</h2>
+            <div id="albums" class="albums">
+                <p>Загрузка альбомов...</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 id="gallery-title">Выберите альбом</h2>
+
+            <div id="status" class="status" role="status">
+                Выберите альбом для просмотра фотографий.
+            </div>
+
+            <div id="gallery" class="gallery"></div>
+
+            <div id="pagination" class="pagination"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Лабораторная работа №9 — Fetch API / AJAX</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

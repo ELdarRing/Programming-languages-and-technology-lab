@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Kanban Board</h1>
+        <p>Управление задачами и проектами</p>
+    </header>
+
+    <main class="container">
+
+        <form id="task-form" class="task-form">
+            <input
+                type="text"
+                id="task-title"
+                placeholder="Название задачи"
+                required
+            >
+
+            <input
+                type="text"
+                id="task-description"
+                placeholder="Описание задачи"
+            >
+
+            <button type="submit">Добавить задачу</button>
+        </form>
+
+        <div id="status-message" class="status-message"></div>
+
+        <section class="board">
+
+            <div class="column" data-status="todo">
+                <h2>К выполнению</h2>
+                <div id="todo" class="task-list"></div>
+            </div>
+
+            <div class="column" data-status="inprogress">
+                <h2>В процессе</h2>
+                <div id="inprogress" class="task-list"></div>
+            </div>
+
+            <div class="column" data-status="done">
+                <h2>Выполнено</h2>
+                <div id="done" class="task-list"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Лабораторная работа — Kanban Board
+    </footer>
+
+    <script type="module" src="js/ui.js"></script>
+</body>
+</html>
